@@ -2,6 +2,12 @@
 
 # Jacquard
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-jacquard — Jacquard — the loom you program: a Weft-8 8-bit assembler and VM with the device's sensors as memory-mapped peripherals." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
@@ -161,7 +167,6 @@ from `file://` and from GitHub Pages.
 The spec asks for "a program using all **28** opcodes" and then names twenty-seven:
 `LDI MOV LOAD STORE ADD SUB AND OR XOR NOT SHL SHR CMP JMP JZ JNZ JG JL CALL RET PUSH POP IN OUT RAND NOP HLT`.
 The machine has **27**, and this README says so rather than inventing a twenty-eighth to satisfy a number.
-
 
 ## The Weft-8 family
 
