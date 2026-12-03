@@ -9,10 +9,10 @@
       "at": "2026-11-04T20:01:04Z"
     },
     "docs/index.html": {
-      "sha": "53cb40d1300526f0eb4f6e75d195a1f27a01a3f8",
-      "producer": "bootstrap@2026-11-04",
+      "sha": "db671d6a14e91fec0e83d53f216487761cd13a4f",
+      "producer": "cycle@2026-11-30-contrast-ghost-ink",
       "class": "generated",
-      "at": "2026-11-06T11:00:48Z"
+      "at": "2026-11-30T12:56:54Z"
     },
     "docs/play/index.html": {
       "sha": "2df34df23a3ee388067009b4e90d107fd6198e41",
@@ -27,5 +27,5 @@
       "at": "2026-11-10T15:11:12Z"
     }
   },
-  "updated": "2026-11-10T15:11:12Z"
+  "updated": "2026-11-30T12:56:54Z"
 }

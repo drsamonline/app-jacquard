@@ -368,11 +368,16 @@ step · run · reset      watch it happen</pre>
     --mut: #5c6470;
   }
 
-/* ---- a11y: the ghost took a light ink onto a light page -------------------
-   .btn.ghost set rgb(233,226,212) unconditionally while the page behind it is
-   white in both themes: 1.29:1. The page does not change with the theme, so
-   neither does the ink. */
-.btn.ghost{color:#3f3529!important}
+/* ---- a11y: the ghost ink follows the page it is actually on ---------------
+   This block used to force .btn.ghost to rgb(63,53,41) "because the page behind
+   it is white in both themes". That premise was false: body's background is a
+   literal dark gradient (#100e0a / #0e0c08, above), not var(--paper), so the
+   light-theme variables set just above never reach it. The measured result was
+   dark ink on a near-black hero — 1.63:1 on "Read the reference card" (audit's
+   contrast job, runs 43879913419 and 45214674681, page app-jacquard). The base
+   rule's own ink (rgb(233,226,212)) is the one that matches this page, so the
+   override is gone and the ghost is readable again. Measured, not assumed:
+   tools/contrast_pixels.py now reports unreadable=0 for this page. */
 code{background:#f3ead9!important;color:#3f3529!important}
 </style>
 
